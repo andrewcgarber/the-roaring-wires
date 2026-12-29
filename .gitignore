@@ -1,0 +1,8 @@
+# Made on your own computer, too big or too personal to share
+MoviePhone/recordings/
+MoviePhone/sent/
+MoviePhone/voice-engine/
+MoviePhone/new-quotes.txt
+MoviePhone/username.txt
+__pycache__/
+.DS_Store
